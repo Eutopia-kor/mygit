@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+  font-family: "Pretendard", "Noto Sans KR", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.container {
+  max-width: 680px;
+  margin: 2rem auto;
+  padding: 0 1rem 2rem;
+}
+
+h1,
+h2 {
+  margin: 0 0 1rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-top: 0.8rem;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #c8ced8;
+  border-radius: 8px;
+  padding: 0.65rem 0.75rem;
+}
+
+button {
+  border: 1px solid #c8ced8;
+  background: #fff;
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+  margin-top: 0.9rem;
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f3f7ff;
+}
+
+button.primary {
+  background: #2f6fec;
+  color: #fff;
+  border: none;
+}
+
+button.primary:hover {
+  background: #2458bc;
+}
+
+.scenario-buttons {
+  margin-top: 0.9rem;
+}
+
+#resultList > div {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eceff3;
+  padding: 0.65rem 0;
+}
+
+#resultList dt {
+  font-weight: 600;
+}
+
+#resultList dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
