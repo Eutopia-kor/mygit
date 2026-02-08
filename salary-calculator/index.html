@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>급여 계산기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>로컬 급여 계산기</h1>
+
+    <section class="card">
+      <label for="years">연차(년)</label>
+      <input id="years" type="number" min="0" step="1" placeholder="예: 5" />
+
+      <label for="annualSalary">세전연봉(만원)</label>
+      <input id="annualSalary" type="number" min="0" step="10" placeholder="예: 6000" />
+
+      <div class="scenario-buttons">
+        <button data-weight="1">기준값(100%)</button>
+        <button data-weight="0.95">95%</button>
+        <button data-weight="0.9">90%</button>
+      </div>
+
+      <button id="calculateBtn" class="primary">계산하기</button>
+      <button id="downloadCsvBtn">결과 CSV 다운로드</button>
+    </section>
+
+    <section class="card">
+      <h2>결과</h2>
+      <dl id="resultList">
+        <div><dt>세전 월급여</dt><dd id="grossMonthly">-</dd></div>
+        <div><dt>세후 월 실수령(대략)</dt><dd id="netMonthly">-</dd></div>
+        <div><dt>DC 퇴직금 월 적립</dt><dd id="dcMonthly">-</dd></div>
+        <div><dt>퇴직금 포함 체감 월수령</dt><dd id="effectiveMonthly">-</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
